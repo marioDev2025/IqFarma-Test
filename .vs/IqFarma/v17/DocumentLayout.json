@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F29ACB8C-A2B2-4C29-87C1-203E73A13701}|VentasWeb\\IqFarmaWeb.csproj|c:\\proy_lperu\\022_ventas_web_mvc\\ventasweb\\ventasweb\\scripts\\views\\usuario_listar.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F29ACB8C-A2B2-4C29-87C1-203E73A13701}|VentasWeb\\IqFarmaWeb.csproj|solutionrelative:ventasweb\\scripts\\views\\usuario_listar.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E595A57-BC8C-470D-9EA1-287A9547F592}|CapaModelo\\CapaModelo.csproj|c:\\proy_lperu\\022_ventas_web_mvc\\ventasweb\\capamodelo\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E595A57-BC8C-470D-9EA1-287A9547F592}|CapaModelo\\CapaModelo.csproj|solutionrelative:capamodelo\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF114377-3AB3-455C-923F-66993DCB9235}|CapaDatos\\CapaDatos.csproj|c:\\proy_lperu\\022_ventas_web_mvc\\ventasweb\\capadatos\\cd_usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF114377-3AB3-455C-923F-66993DCB9235}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\cd_usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F29ACB8C-A2B2-4C29-87C1-203E73A13701}|VentasWeb\\IqFarmaWeb.csproj|c:\\proy_lperu\\022_ventas_web_mvc\\ventasweb\\ventasweb\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F29ACB8C-A2B2-4C29-87C1-203E73A13701}|VentasWeb\\IqFarmaWeb.csproj|solutionrelative:ventasweb\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F29ACB8C-A2B2-4C29-87C1-203E73A13701}|VentasWeb\\IqFarmaWeb.csproj|c:\\proy_lperu\\022_ventas_web_mvc\\ventasweb\\ventasweb\\views\\usuario\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F29ACB8C-A2B2-4C29-87C1-203E73A13701}|VentasWeb\\IqFarmaWeb.csproj|solutionrelative:ventasweb\\views\\usuario\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F29ACB8C-A2B2-4C29-87C1-203E73A13701}|VentasWeb\\VentasWeb.csproj|C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\ventasweb\\views\\usuario\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F29ACB8C-A2B2-4C29-87C1-203E73A13701}|VentasWeb\\VentasWeb.csproj|solutionrelative:ventasweb\\views\\usuario\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\CapaModelo\\Usuario.cs",
+              "RelativeDocumentMoniker": "CapaModelo\\Usuario.cs",
+              "ToolTip": "C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\CapaModelo\\Usuario.cs",
+              "RelativeToolTip": "CapaModelo\\Usuario.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T05:22:30.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CD_Usuario.cs",
+              "DocumentMoniker": "C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\CapaDatos\\CD_Usuario.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\CD_Usuario.cs",
+              "ToolTip": "C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\CapaDatos\\CD_Usuario.cs",
+              "RelativeToolTip": "CapaDatos\\CD_Usuario.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAKcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T05:22:18.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\VentasWeb\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "VentasWeb\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\VentasWeb\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "VentasWeb\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T05:15:23.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Usuario_Listar.js",
+              "DocumentMoniker": "C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\VentasWeb\\Scripts\\Views\\Usuario_Listar.js",
+              "RelativeDocumentMoniker": "VentasWeb\\Scripts\\Views\\Usuario_Listar.js",
+              "ToolTip": "C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\VentasWeb\\Scripts\\Views\\Usuario_Listar.js",
+              "RelativeToolTip": "VentasWeb\\Scripts\\Views\\Usuario_Listar.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-08-01T05:14:40.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\VentasWeb\\Views\\Usuario\\Crear.cshtml",
+              "RelativeDocumentMoniker": "VentasWeb\\Views\\Usuario\\Crear.cshtml",
+              "ToolTip": "C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\VentasWeb\\Views\\Usuario\\Crear.cshtml",
+              "RelativeToolTip": "VentasWeb\\Views\\Usuario\\Crear.cshtml",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAQwLIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-01T04:20:22.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\VentasWeb\\Views\\Usuario\\Crear.cshtml",
+              "RelativeDocumentMoniker": "VentasWeb\\Views\\Usuario\\Crear.cshtml",
+              "ToolTip": "C:\\Proy_LPERU\\022_VENTAS_WEB_MVC\\VentasWeb\\VentasWeb\\Views\\Usuario\\Crear.cshtml",
+              "RelativeToolTip": "VentasWeb\\Views\\Usuario\\Crear.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwE4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-01T05:14:14.848Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

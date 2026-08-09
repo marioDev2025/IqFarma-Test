@@ -1,0 +1,54 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Sistema de Usuarios</title>
+
+    @Styles.Render("~/Content/css")
+    @Styles.Render("~/Content/PluginsCSS")
+
+    @Scripts.Render("~/bundles/modernizr")
+
+    @RenderSection("estilos", required: false)
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+
+            <a class="navbar-brand" href="@Url.Action("Crear","Usuario")">
+                Sistema de Usuarios
+            </a>
+
+        </div>
+    </nav>
+
+
+    <div class="container mt-4">
+
+        @RenderBody()
+
+        <hr />
+
+        <footer class="text-center">
+            <p>&copy; @DateTime.Now.Year - IQFarma</p>
+        </footer>
+
+    </div>
+
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @Scripts.Render("~/Content/PluginsJS")
+
+
+    @RenderSection("scripts", required: false)
+
+</body>
+</html>

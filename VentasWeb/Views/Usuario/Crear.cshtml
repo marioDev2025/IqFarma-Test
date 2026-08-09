@@ -1,0 +1,185 @@
+﻿@{
+    ViewBag.Title = "Usuarios";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="#">Mantenimiento</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Usuarios</li>
+    </ol>
+</nav>
+
+
+<div class="row">
+    <div class="col-sm-12">
+
+        <div class="card">
+
+            <div class="card-header bg-secondary text-white">
+                Lista de Usuarios
+            </div>
+
+
+            <div class="card-body">
+
+                <div class="row">
+                    <div class="col-sm-4">
+                        <button type="button" class="btn btn-sm btn-success" onclick="abrirPopUpForm(null)">
+                            <i class="fa fa-plus"></i> Agregar Nuevo
+                        </button>
+                    </div>
+                </div>
+
+
+                <hr />
+
+
+                <div class="row mt-3">
+
+                    <div class="col-sm-12">
+
+                        <table id="tbdata" class="table table-striped table-bordered nowrap compact" style="width:100%">
+
+                            <thead>
+                                <tr>
+                                    <th>Código</th>
+                                    <th>Usuario</th>
+                                    <th>Contraseña</th>
+                                    <th>Fecha</th>
+                                    <th>Área</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+
+
+<!-- Modal -->
+<div class="modal fade" id="FormModal" tabindex="-1" role="dialog" data-backdrop="static">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+
+            <div class="modal-header bg-secondary text-white">
+
+                <h5 class="modal-title">
+                    Usuario
+                </h5>
+
+                <button type="button" class="close" data-dismiss="modal">
+                    <span>&times;</span>
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <form id="form" autocomplete="off">
+
+
+                    <input id="txtid" type="hidden" value="0" />
+
+                    <div class="form-group">
+
+                        <label>
+                            Usuario
+                        </label>
+
+                        <input id="txtNombres"
+                               name="Nombres"
+                               class="form-control form-control-sm" />
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+                            Contraseña
+                        </label>
+
+                        <input id="txtClave"
+                               name="Clave"
+                               type="password"
+                               class="form-control form-control-sm" />
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+                            Área
+                        </label>
+
+                        <select id="cboArea"
+                                name="Area"
+                                class="form-control form-control-sm">
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+                            Fecha
+                        </label>
+
+                        <input id="txtFecha"
+                               name="Fecha"
+                               type="date"
+                               class="form-control form-control-sm" />
+
+                    </div>
+                </form>
+            </div>
+
+            <div class="modal-footer">
+
+                <button class="btn btn-sm btn-danger" data-dismiss="modal">
+                    Cerrar
+                </button>
+
+
+                <button class="btn btn-sm btn-primary" onclick="Guardar()">
+                    Guardar
+                </button>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+
+    const urls = {
+        listarArea: '@Url.Action("ListarArea", "Usuario")',
+        obtener: '@Url.Action("Obtener", "Usuario")',
+        guardar: '@Url.Action("Guardar", "Usuario")',
+        eliminar: '@Url.Action("Eliminar", "Usuario")',
+        idiomaDataTable: '@Url.Content("~/Content/Plugins/datatables/js/datatable_spanish.json")'
+    };
+
+</script>
+
+
+@section scripts{
+    <script src="@Url.Content("~/Scripts/Views/Usuario_Listar.js")?v=@DateTime.Now.Ticks"></script>
+}
