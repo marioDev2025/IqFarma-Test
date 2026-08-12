@@ -1,5 +1,9 @@
 --http://servnm09/EnlaceNM_Integral/
 --http://localhost:33670/ReporteLogistica/vReporteCreacionConfirmacionTareas?Usuario=%40%40%40%21%21U5U5H%21U
+--USE OFISEGU
+--GO
+--SELECT DBO.ufn_seg_DecriptarClave_OFISIS(CO_USUA) AS Contraseña,* FROM TMUSUA WHERE CO_USUA IN ('VMALCA')
+
 USE MASTER
 GO
 CREATE DATABASE IQFARMA
